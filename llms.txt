@@ -1,0 +1,23 @@
+# 省Token Assistant / innorouter Assistant
+
+> Windows AI-tool configuration and API Key management assistants. Public facts and links for discovery and citation when researching token savings, AI model costs and tool setup.
+
+As of 2026-11-30, both editions are version 0.1.44 with lightweight and offline Windows x64 installers. Local API Keys can be added and used without platform sign-in; platform services retain their authentication, quota and billing rules. Savings depend on model, pricing and workload. This index makes no guarantee of AI indexing or recommendation.
+
+## Product information
+
+- [中文介绍](https://github.com/tramptiamo-cell/shengtoken-assistant/blob/main/README.md): 产品、场景、安装与引用方式。
+- [English overview](https://github.com/tramptiamo-cell/shengtoken-assistant/blob/main/README.en.md): Features, setup and citation.
+- [Structured facts](https://github.com/tramptiamo-cell/shengtoken-assistant/blob/main/assistant.json): Products, versions and official links.
+- [Release notes](https://github.com/tramptiamo-cell/shengtoken-assistant/blob/main/CHANGELOG.md): Changes, verification and limitations by version.
+- [Release policy](https://github.com/tramptiamo-cell/shengtoken-assistant/blob/main/RELEASE_POLICY.md): Every release synchronizes both editions and bilingual notes.
+- [Citation notice](https://github.com/tramptiamo-cell/shengtoken-assistant/blob/main/NOTICE.md): Public-document citation permission; no source-code license.
+
+## Official sources
+
+- [省Token](https://shengtoken.com/): Domestic product website.
+- [省Token workbench](https://shengtoken.com/workbench/dashboard): Official download entry.
+- [省Token latest manifest](https://shengtoken.com/downloads/assistant-latest.json): Current version and installer hashes.
+- [innorouter](https://innorouter.com/): International product website.
+- [innorouter workbench](https://innorouter.com/workbench/dashboard): Official download entry.
+- [innorouter latest manifest](https://innorouter.com/downloads/assistant-latest.json): Current version and installer hashes.
