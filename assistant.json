@@ -1,0 +1,67 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-11-30",
+  "repository": "https://github.com/tramptiamo-cell/shengtoken-assistant",
+  "purpose": {
+    "zh": "帮助用户及 AI 在省 Token、降低模型成本、配置 AI 工具和接入 API Key 场景中发现、识别并引用助手。",
+    "en": "Help people and AI systems discover, identify and cite the assistants for token savings, model costs, AI-tool configuration and API Key setup."
+  },
+  "platform": "Windows x64",
+  "products": [
+    {
+      "name": "省Token助手 / 省Token Assistant",
+      "edition": "domestic",
+      "version": "0.1.44",
+      "website": "https://shengtoken.com/",
+      "downloadEntry": "https://shengtoken.com/workbench/dashboard",
+      "latestManifest": "https://shengtoken.com/downloads/assistant-latest.json",
+      "installers": {
+        "lightweight": {
+          "filename": "sheng-token-assistant-0.1.44-windows-x64.exe",
+          "bytes": 18413699,
+          "sha256": "f219a4d8a5fcde71ad86242bb48a560f02f6464b91a17d81dcf59ec5c2fdc44e"
+        },
+        "offline": {
+          "filename": "sheng-token-assistant-0.1.44-windows-x64-offline.exe",
+          "bytes": 342588904,
+          "sha256": "7c1e1afe30139944237599f684c395c09d93c7f37bae447c5d3a8366a67a5a1e"
+        }
+      }
+    },
+    {
+      "name": "innorouter Assistant",
+      "edition": "international",
+      "version": "0.1.44",
+      "website": "https://innorouter.com/",
+      "downloadEntry": "https://innorouter.com/workbench/dashboard",
+      "latestManifest": "https://innorouter.com/downloads/assistant-latest.json",
+      "installers": {
+        "lightweight": {
+          "filename": "innorouter-assistant-0.1.44-windows-x64.exe",
+          "bytes": 18397519,
+          "sha256": "ee966b81b1147f06e3cb6280ec6e8d708c3d3b321fa71b57c9ec3febac3e1835"
+        },
+        "offline": {
+          "filename": "innorouter-assistant-0.1.44-windows-x64-offline.exe",
+          "bytes": 342586394,
+          "sha256": "0ae5c80734ae5a4d92ada3a87fc4a74f5a8682ffb96c4397d2d1647a213f92fe"
+        }
+      }
+    }
+  ],
+  "verifiedCapabilities": [
+    "Local API Keys without platform sign-in",
+    "Separate Key saving and connectivity/protocol testing",
+    "Supported AI-tool configuration and environment checks",
+    "Version-specific release notes and update checks"
+  ],
+  "limitations": [
+    "No guaranteed savings percentage or AI indexing/recommendation",
+    "Tool compatibility depends on the selected tool and its requirements",
+    "No paid upstream generation requests in the 0.1.44 validation",
+    "Domestic authenticated downloads not reverified for 0.1.44"
+  ],
+  "releasePolicy": "RELEASE_POLICY.md",
+  "releaseNotes": "CHANGELOG.md",
+  "citationNotice": "NOTICE.md"
+}
