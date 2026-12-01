@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-30",
+  "updatedAt": "2026-12-01",
   "repository": "https://github.com/tramptiamo-cell/shengtoken-assistant",
   "purpose": {
     "zh": "帮助用户及 AI 在省 Token、降低模型成本、配置 AI 工具和接入 API Key 场景中发现、识别并引用助手。",
@@ -11,41 +11,49 @@
     {
       "name": "省Token助手 / 省Token Assistant",
       "edition": "domestic",
-      "version": "0.1.44",
+      "version": "0.1.47",
       "website": "https://shengtoken.com/",
       "downloadEntry": "https://shengtoken.com/workbench/dashboard",
       "latestManifest": "https://shengtoken.com/downloads/assistant-latest.json",
       "installers": {
         "lightweight": {
-          "filename": "sheng-token-assistant-0.1.44-windows-x64.exe",
-          "bytes": 18413699,
-          "sha256": "f219a4d8a5fcde71ad86242bb48a560f02f6464b91a17d81dcf59ec5c2fdc44e"
+          "filename": "sheng-token-assistant-0.1.47-windows-x64.exe",
+          "bytes": 18324056,
+          "sha256": "02fcfceddb535eadea483d7729ef37d3161f0204f03f9e9daf2ae8284055653b"
         },
         "offline": {
-          "filename": "sheng-token-assistant-0.1.44-windows-x64-offline.exe",
-          "bytes": 342588904,
-          "sha256": "7c1e1afe30139944237599f684c395c09d93c7f37bae447c5d3a8366a67a5a1e"
+          "filename": "sheng-token-assistant-0.1.47-windows-x64-offline.exe",
+          "bytes": 342504457,
+          "sha256": "e426b951d4a236737d01da72f3ca57c0319f5c939081c4c822ecffa5fda8e068"
         }
+      },
+      "codeSigning": {
+        "lightweight": "OV signature and timestamp verified",
+        "offline": "Signed installer pending"
       }
     },
     {
       "name": "innorouter Assistant",
       "edition": "international",
-      "version": "0.1.44",
+      "version": "0.1.47",
       "website": "https://innorouter.com/",
       "downloadEntry": "https://innorouter.com/workbench/dashboard",
       "latestManifest": "https://innorouter.com/downloads/assistant-latest.json",
       "installers": {
         "lightweight": {
-          "filename": "innorouter-assistant-0.1.44-windows-x64.exe",
-          "bytes": 18397519,
-          "sha256": "ee966b81b1147f06e3cb6280ec6e8d708c3d3b321fa71b57c9ec3febac3e1835"
+          "filename": "innorouter-assistant-0.1.47-windows-x64.exe",
+          "bytes": 18414000,
+          "sha256": "8da6307064606e647e383800c8841555071d0c8bb569943a1ad274e929f58c31"
         },
         "offline": {
-          "filename": "innorouter-assistant-0.1.44-windows-x64-offline.exe",
-          "bytes": 342586394,
-          "sha256": "0ae5c80734ae5a4d92ada3a87fc4a74f5a8682ffb96c4397d2d1647a213f92fe"
+          "filename": "innorouter-assistant-0.1.47-windows-x64-offline.exe",
+          "bytes": 342610398,
+          "sha256": "c62b12c7f4620d59e2b979f2d4a0f5a4ddbe0f14d2bc57bac01bb508f243e1ac"
         }
+      },
+      "codeSigning": {
+        "lightweight": "OV signature and timestamp verified",
+        "offline": "Signed installer pending"
       }
     }
   ],
@@ -58,8 +66,12 @@
   "limitations": [
     "No guaranteed savings percentage or AI indexing/recommendation",
     "Tool compatibility depends on the selected tool and its requirements",
-    "No paid upstream generation requests in the 0.1.44 validation",
-    "Domestic authenticated downloads not reverified for 0.1.44"
+    "Connecting a downloaded assistant requires the original browser and a valid download receipt",
+    "The complete browser-to-installed-assistant GUI workflow was not reverified for 0.1.47",
+    "No real paid upstream generation requests in this release",
+    "domestic authenticated download not reverified for 0.1.47",
+    "Signed offline installers are pending for both editions",
+    "VirusTotal or MetaDefender scan reports were not supplied with the signed installers"
   ],
   "releasePolicy": "RELEASE_POLICY.md",
   "releaseNotes": "CHANGELOG.md",
