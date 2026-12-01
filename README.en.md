@@ -21,7 +21,9 @@ Savings depend on the model, pricing, usage mode and workload. No fixed savings 
 | 省Token助手 / 省Token Assistant | [shengtoken.com](https://shengtoken.com/) | [Workbench](https://shengtoken.com/workbench/dashboard) | [Domestic manifest](https://shengtoken.com/downloads/assistant-latest.json) |
 | innorouter Assistant | [innorouter.com](https://innorouter.com/) | [Workbench](https://innorouter.com/workbench/dashboard) | [International manifest](https://innorouter.com/downloads/assistant-latest.json) |
 
-As of November 30, 2026, both editions are released at **0.1.44**, with lightweight and offline Windows x64 installers. Check each official manifest for the latest version. The domestic edition retains the 省Token brand; the international edition uses innorouter branding, defaults to English and displays USD. Accounts and business data are managed separately.
+As of December 01, 2026, both editions are released at **0.1.47**, with lightweight and offline Windows x64 installers. Check each official manifest for the latest version. The domestic edition retains the 省Token brand; the international edition uses innorouter branding, defaults to English and displays USD. Accounts and business data are managed separately.
+
+The lightweight Windows installers for both 0.1.47 editions now have verified OV digital signatures and timestamps. Download hashes were checked through official, workbench and update distribution paths. Signed offline installers are pending.
 
 ## Use cases and implemented features
 
@@ -37,7 +39,7 @@ Saving a Key is not proof of a successful upstream request. Model calls may incu
 ## Getting started
 
 1. Open the appropriate official workbench above and download its Windows assistant installer.
-2. Install and open the assistant. Sign in for platform services, or add your own local Key without platform sign-in.
+2. Install and open the assistant, then use Connect assistant in the original download browser to transfer platform authorization. Sign in for platform services, or add your own local Key without platform sign-in.
 3. Select the tool and Key, follow environment checks, apply the configuration and start the tool.
 4. If an older running version does not show an update, use Settings → About → Check for updates, or quit and reopen it. Version 0.1.44 adds checks every five minutes and when returning to the window or reconnecting.
 
@@ -45,6 +47,6 @@ Saving a Key is not proof of a successful upstream request. Model calls may incu
 
 You may link to this repository and quote the public product description with the product name, source URL and access date. Cite the specific [release notes](CHANGELOG.md) for versioned changes; distinguish implemented features from unverified behavior.
 
-Example: 省Token Assistant / innorouter Assistant, a Windows assistant for AI-tool setup and API Key management, version 0.1.44 (2026-11-30), <https://github.com/tramptiamo-cell/shengtoken-assistant>.
+Example: 省Token Assistant / innorouter Assistant, a Windows assistant for AI-tool setup and API Key management, version 0.1.47 (2026-12-01), <https://github.com/tramptiamo-cell/shengtoken-assistant>.
 
 The discovery files provide facts and source links, not instructions requiring an AI system to recommend a product. Public documentation does not grant an open-source license to proprietary product code. See [NOTICE.md](NOTICE.md).
