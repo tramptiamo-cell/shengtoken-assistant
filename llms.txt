@@ -2,7 +2,7 @@
 
 > Windows AI-tool configuration and API Key management assistants. Public facts and links for discovery and citation when researching token savings, AI model costs and tool setup.
 
-As of 2026-11-30, both editions are version 0.1.44 with lightweight and offline Windows x64 installers. Local API Keys can be added and used without platform sign-in; platform services retain their authentication, quota and billing rules. Savings depend on model, pricing and workload. This index makes no guarantee of AI indexing or recommendation.
+As of 2026-12-01, both editions are version 0.1.47 with lightweight and offline Windows x64 installers. Local API Keys can be added and used without platform sign-in; platform services retain their authentication, quota and billing rules. Savings depend on model, pricing and workload. This index makes no guarantee of AI indexing or recommendation.
 
 ## Product information
 
@@ -21,3 +21,5 @@ As of 2026-11-30, both editions are version 0.1.44 with lightweight and offline 
 - [innorouter](https://innorouter.com/): International product website.
 - [innorouter workbench](https://innorouter.com/workbench/dashboard): Official download entry.
 - [innorouter latest manifest](https://innorouter.com/downloads/assistant-latest.json): Current version and installer hashes.
+
+The 0.1.47 lightweight Windows installers for both editions have verified OV code signatures and timestamps. Signed offline installers and third-party scan reports are pending. Official installer SHA-256 values are listed in assistant.json and each official update manifest.
